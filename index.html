@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kaleb Keller | Electrical Engineering Portfolio</title>
   <style>
+    .intro { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.headshot {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--border);
+}
     :root {
       --bg: #f7f8fa;
       --card: #ffffff;
@@ -65,8 +73,13 @@
   <div class="wrap">
 
     <header>
-      <h1>Kaleb Keller</h1>
-      <p class="headline">Electrical Engineering student at the University of Colorado Boulder</p>
+<div class="intro">
+  <img class="headshot" src="Headshot.jpg" alt="Photo of Kaleb Keller">
+  <div>
+    <h1>Kaleb Keller</h1>
+    <p class="headline">Electrical Engineering student at the University of Colorado Boulder</p>
+  </div>
+</div>
       <div class="buttons">
         <a class="btn primary" href="Keller_Kaleb_Resume.docx">Download Resume</a>
         <a class="btn" href="mailto:kaleb.keller@colorado.edu">Email Me</a>
